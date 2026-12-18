@@ -1,0 +1,24 @@
+name: Bug report
+description: Something in Sisulog does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues here are public. Please do not include personal data, and do not attach Progress photos.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Settings, About.
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version

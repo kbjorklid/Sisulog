@@ -1,0 +1,11 @@
+name: Idea
+description: Suggest something Sisulog could do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do that you cannot do now?
+      description: Describe the need first; a solution is optional.
+    validations:
+      required: true
