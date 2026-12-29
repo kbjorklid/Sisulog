@@ -1,6 +1,6 @@
 # Sisulog
 
-Sisulog is an Android app for logging strength training. It works offline, for one lifter per phone: no account, no network access, no analytics.
+Sisulog is an Android app for logging strength training. It works offline, for one lifter per phone: no account, no analytics, and no network access unless you turn AI on.
 
 This repository is the public face of the app:
 
